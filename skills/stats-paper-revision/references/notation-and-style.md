@@ -3,6 +3,11 @@
 Rules for symbols, terms and sentence-level style. Several of these rules produce
 global changes, so read R-NOTA-06 before applying any of them.
 
+The rules here are self-contained. When the `stat-writing` skill is installed, its
+`references/35-prose.md` carries the fuller treatment of word choice, sentence
+shape, cohesion and paragraph structure, including the clutter and nominalization
+lookup tables.
+
 ## R-NOTA-01 Do not use a bare letter as a named object
 
 **Rule.** When a quantity is an object that the text refers to by name, introduce a

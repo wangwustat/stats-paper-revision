@@ -4,6 +4,11 @@ The method the author asked for: read every sentence, ask whether it earns its
 place, and mark the ones that do not. A sentence is a problem when its meaning is
 vague or when it does not connect to what surrounds it.
 
+The criteria below judge the argument. When the `stat-writing` skill is installed,
+its `references/35-prose.md` carries the prose mechanics underneath them: word
+choice, topic and stress position, cohesion between sentences, and paragraph
+structure.
+
 ## The four criteria
 
 Apply all four to each sentence. A sentence that fails any one of them is a
